@@ -1,0 +1,17 @@
+{
+  "name": "bdm-tracker-api",
+  "version": "1.0.0",
+  "description": "BDM Tracker backend — Node.js + Express + Google Sheets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "google-auth-library": "^9.14.0",
+    "google-spreadsheet": "^4.1.4"
+  }
+}
